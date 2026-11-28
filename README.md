@@ -20,7 +20,7 @@ python3 -m http.server 8000
 Any static host works. Point it at the repo root (no build command, output directory `/`):
 
 - **Cloudflare Pages / Netlify:** connect the repo, leave the build command empty.
-- **GitHub Pages (current):** deploys from branch `main`, folder `/`. `CNAME` sets the domain `leonida.noonly-studios.de`; DNS needs a `CNAME` record `leonida` → `noonly-studios.github.io`.
+- **GitHub Pages (current):** repo `noonly-studios/noonly-studios.github.io`, deploys from branch `main`, folder `/`, served at https://noonly-studios.github.io/. To move to a custom domain later, add a `CNAME` file and update the store URLs.
 
 ## app-ads.txt (step 5)
 
