@@ -6,7 +6,7 @@ Plain static site, no build step. Serves:
 - `/privacy/` – privacy policy (store listings, AdMob, RevenueCat)
 - `/support/` – support page with contact email
 - `/imprint/` – Impressum (§ 5 DDG)
-- `/app-ads.txt` – not added yet (release step 5)
+- `/app-ads.txt` – AdMob authorised sellers (publisher pub-3422635383501376)
 
 ## Preview locally
 
