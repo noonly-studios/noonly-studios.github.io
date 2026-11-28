@@ -1,0 +1,5 @@
+# Keep this site out of search engines.
+# app-ads.txt stays crawlable: AdMob's crawler must read it to verify the app.
+User-agent: *
+Allow: /app-ads.txt
+Disallow: /
