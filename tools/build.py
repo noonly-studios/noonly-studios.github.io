@@ -231,7 +231,7 @@ def page(lang):
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="{SITE}{PATHS[lang]}">
   <title>{e(t['title'])}</title>
   <meta name="description" content="{e(t['description'])}">
   <meta name="theme-color" content="#C2338F">

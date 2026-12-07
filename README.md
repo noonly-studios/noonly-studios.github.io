@@ -6,7 +6,8 @@ Static site, served by GitHub Pages from this repo (`noonly-studios/noonly-studi
 - `/privacy/` – privacy policy (store listings, AdMob, RevenueCat)
 - `/support/` – support page with contact email
 - `/app-ads.txt` – AdMob authorised sellers (publisher pub-3422635383501376)
-- `/robots.txt` – keeps search engines out, except `app-ads.txt`; every page also has `noindex, nofollow`
+- `/robots.txt` – allows crawling and points to `/sitemap.xml`. The landing pages are indexable; `/privacy/` and `/support/` carry a `noindex` tag instead (a robots.txt block would hide that tag from search engines)
+- `/sitemap.xml` – the four landing pages with their language alternates
 
 ## Landing page
 

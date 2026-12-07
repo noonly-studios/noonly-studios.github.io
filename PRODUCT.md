@@ -45,7 +45,7 @@ Constraints:
 - The game is released; write for a released game, with no pre-launch wording.
 - Stores: Google Play is live (listing URL still to be filled in); App Store is "coming soon".
 - Languages: the site ships in all four app languages (EN, DE, FR, ES), with informal address ("du" / "tu" / "tú") as in the app.
-- Search engines are kept out on purpose: `robots.txt` disallows everything except `/app-ads.txt`, and every page has `noindex, nofollow`.
+- The landing pages (EN, DE, FR, ES) are indexable and listed in `sitemap.xml`. The privacy policy and support page are kept out of search results with a `noindex` tag; `robots.txt` allows crawling so that tag can be read.
 - No Impressum page on the site (the user's decision).
 
 ## Brand Commitments

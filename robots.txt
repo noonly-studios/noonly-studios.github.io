@@ -1,5 +1,8 @@
-# Keep this site out of search engines.
-# app-ads.txt stays crawlable: AdMob's crawler must read it to verify the app.
+# The landing pages (/, /de/, /fr/, /es/) may be indexed.
+# /privacy/ and /support/ stay crawlable on purpose: they carry a noindex tag,
+# and search engines only see that tag if they are allowed to fetch the page.
+# app-ads.txt must stay crawlable for AdMob.
 User-agent: *
-Allow: /app-ads.txt
-Disallow: /
+Allow: /
+
+Sitemap: https://noonly-studios.github.io/sitemap.xml
