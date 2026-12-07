@@ -246,7 +246,8 @@ Surface fill (white on paper, night-2 in dark mode), 1px border (lilac-2 / night
 - **Do** keep white text on magenta or night, and switch to ink (#2A0A1E) on the coral-to-orange band.
 - **Do** use the soft negative-spread shadows only on phones, app icons and the primary button.
 - **Do** keep the legal pages plain: one 46rem column, system light/dark, the sunset only as the 6px top strip.
-- **Do** respect reduced motion: no pinned scroll rail and no transitions when it is set.
+- **Do** respect reduced motion: no transitions when it is set.
+- **Don't** capture vertical scrolling. The rail only moves on horizontal gestures and its buttons.
 
 ### Don't:
 - **Don't** use game key art, logos or official imagery anywhere; the app's own screens and icon are the only imagery.

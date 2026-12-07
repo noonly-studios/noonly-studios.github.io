@@ -65,12 +65,6 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1.5
   grid-template-rows: auto auto 1fr;
   overflow: hidden;
 }
-.pinned .hero {
-  position: sticky;
-  top: 0;
-  height: 100vh;
-  height: 100svh;
-}
 
 .bar {
   display: flex; align-items: center; gap: 12px 28px; flex-wrap: wrap;
@@ -139,7 +133,6 @@ h1 {
   pointer-events: none;
 }
 .rail, .rail-ctrl { position: relative; z-index: 1; }
-.pinned .rail-wrap { container-type: size; }
 .rail-ctrl {
   grid-row: 1;
   z-index: 2;
@@ -167,13 +160,11 @@ h1 {
   display: flex; gap: clamp(20px, 2vw, 32px);
   min-height: 0;
 }
-.pinned .rail { height: calc(100cqh - var(--lane)); will-change: transform; width: max-content; }
 .card {
   flex: none;
   width: 250px;
   display: flex; flex-direction: column; justify-content: space-between;
 }
-.pinned .card { width: max(190px, calc((100cqh - var(--lane) - var(--cap) - 18px) * .4566)); }
 .cap { display: flex; flex-direction: column; gap: 4px; min-height: var(--cap); padding-bottom: 12px; font-weight: 400; }
 .cap-title { font: 25px/1.05 var(--display); letter-spacing: .01em; text-wrap: balance; }
 .cap-line { font: 700 15px/1.3 var(--text); }
@@ -186,19 +177,18 @@ h1 {
 }
 .phone img { width: 100%; height: 100%; object-fit: cover; border-radius: 27px; }
 
-/* Phones, short screens and reduced motion: a native swipe rail. */
-html:not(.pinned) .rail {
+/* A native swipe rail: only horizontal gestures move it; vertical scrolling stays with the page. */
+.rail {
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   scroll-padding-inline: var(--gutter);
   padding-bottom: 36px;
   scrollbar-width: none;
 }
-html:not(.pinned) .rail::-webkit-scrollbar { display: none; }
-html:not(.pinned) .card { width: min(72vw, 280px); scroll-snap-align: start; }
-html:not(.pinned) .rail-wrap { container-type: normal; }
-/* Unpinned, the rail box runs below the fold; give the sunset a fixed run from the top of the phones. */
-html:not(.pinned) .rail-wrap::before {
+.rail::-webkit-scrollbar { display: none; }
+.card { width: min(72vw, 280px); scroll-snap-align: start; }
+/* The rail box runs below the fold; give the sunset a fixed run from the top of the phones. */
+.rail-wrap::before {
   background: linear-gradient(180deg, rgba(196, 60, 110, 0) 0, #F2706A 70px, var(--orange) 280px, var(--orange) 100%);
 }
 

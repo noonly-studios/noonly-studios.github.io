@@ -23,6 +23,6 @@ STORY: The visitor sees in one glance it's an unofficial companion with missions
 
 FIRST VIEWPORT: Brand row top (icon, Anton wordmark, Features/Support/Privacy, language switch). Left: 2-line Anton headline. Right: one paragraph plus Google Play button and an "App Store · soon" pill. Below: a control lane (counter "1 / 9 · 8 to go", prev/next), then the rail of number-captioned phones running off the right edge.
 
-FORM: Screenshot rail, position 6 of my ordered list, dealt as lead. seed:b2a5771feebe3c21. Signature interaction: on screens at least 900x760 without reduced motion, vertical scroll drives the rail sideways under a pinned hero and the counter shows the remainder; each card has its own anchor (#map, #radio). Otherwise a native swipe rail with scroll-snap and prev/next buttons.
+FORM: Screenshot rail, position 6 of my ordered list, dealt as lead. seed:b2a5771feebe3c21. Signature interaction: a native horizontal swipe rail with scroll-snap and prev/next buttons on every screen; the counter shows the remainder and each card has its own anchor (#map, #radio). Vertical scrolling is never captured (user decision: no scroll-jacking).
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance

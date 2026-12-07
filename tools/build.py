@@ -245,7 +245,6 @@ def page(lang):
 </head>
 <body>
   <a class="skip" href="#features">{e(t['nav'][0])}</a>
-  <div class="track" data-track>
   <section class="hero" data-hero>
     <header class="bar">
       <a class="brand" href="{PATHS[lang]}"><img src="/assets/icon.webp" width="44" height="44" alt=""><span>Guideco Leonida</span></a>
@@ -275,7 +274,6 @@ def page(lang):
       </div>
     </div>
   </section>
-  </div>
 
   <main>
   {features(lang, t, listing)}
