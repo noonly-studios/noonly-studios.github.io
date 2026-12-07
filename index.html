@@ -4,32 +4,137 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Guideco Leonida</title>
-  <meta name="description" content="A companion app with maps, collectibles and guides for Leonida.">
-  <link rel="stylesheet" href="/style.css">
+  <title>Guideco Leonida: missions, map and 100% checklist</title>
+  <meta name="description" content="Unofficial fan companion for Android: 190+ missions, a map with 4,000+ locations, 480+ heatmaps, cheats and your 100% checklist. Offline, no account.">
+  <meta name="theme-color" content="#C2338F">
+  <link rel="alternate" hreflang="en" href="https://noonly-studios.github.io/">
+  <link rel="alternate" hreflang="de" href="https://noonly-studios.github.io/de/">
+  <link rel="alternate" hreflang="fr" href="https://noonly-studios.github.io/fr/">
+  <link rel="alternate" hreflang="es" href="https://noonly-studios.github.io/es/">
+  <link rel="alternate" hreflang="x-default" href="https://noonly-studios.github.io/">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/roboto-flex.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/rail.js" defer></script>
 </head>
 <body>
-  <div class="bar"></div>
-  <header>
-    <a class="brand" href="/">Guideco Leonida</a>
-    <nav>
-      <a href="/privacy/">Privacy</a>
-      <a href="/support/">Support</a>
-    </nav>
-  </header>
+  <a class="skip" href="#features">Features</a>
+  <div class="track" data-track>
+  <section class="hero" data-hero>
+    <header class="bar">
+      <a class="brand" href="/"><img src="/assets/icon.webp" width="44" height="44" alt=""><span>Guideco Leonida</span></a>
+      <nav class="links" aria-label="Site">
+        <a href="#features">Features</a>
+        <a href="/support/">Support</a>
+        <a href="/privacy/">Privacy</a>
+      </nav>
+      <nav class="langs" aria-label="Language"><a href="/" hreflang="en" lang="en" title="English" aria-current="true">EN</a><a href="/de/" hreflang="de" lang="de" title="Deutsch">DE</a><a href="/fr/" hreflang="fr" lang="fr" title="Français">FR</a><a href="/es/" hreflang="es" lang="es" title="Español">ES</a></nav>
+    </header>
+    <div class="intro">
+      <h1>Know what&#x27;s left.<br>Find it. Finish it.</h1>
+      <div class="pitch">
+        <p class="lead">Missions, map, heatmaps, cheats and your 100% checklist, on the phone next to your TV.</p>
+        <div class="ctas ">
+        <a class="btn-play" href="https://play.google.com/store/apps/details?id=com.noonly.leonida" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Get it on Google Play</span></a>
+        <span class="btn-soon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>App Store · coming soon</span></span>
+      </div>
+        <p class="fine">Unofficial fan app · Free with ads</p>
+      </div>
+    </div>
+    <div class="rail-wrap">
+      <ol class="rail" data-rail aria-label="App screens">
+        <li class="card" id="map">
+          <h2 class="cap"><span class="cap-title">4,000+ locations</span><span class="cap-line">Interactive map with 120+ categories</span></h2>
+          <div class="phone"><img src="assets/screens/en/map.webp" width="600" height="1339" loading="eager" decoding="async" alt="Screenshot: 4,000+ locations"></div>
+        </li><li class="card" id="missions">
+          <h2 class="cap"><span class="cap-title">190+ missions</span><span class="cap-line">Every mission, chapter by chapter</span></h2>
+          <div class="phone"><img src="assets/screens/en/missions.webp" width="600" height="1339" loading="eager" decoding="async" alt="Screenshot: 190+ missions"></div>
+        </li><li class="card" id="mission-details">
+          <h2 class="cap"><span class="cap-title">Mission details</span><span class="cap-line">Who, where, what it takes and what you get</span></h2>
+          <div class="phone"><img src="assets/screens/en/mdetail.webp" width="600" height="1339" loading="eager" decoding="async" alt="Screenshot: Mission details"></div>
+        </li><li class="card" id="heatmaps">
+          <h2 class="cap"><span class="cap-title">480+ heatmaps</span><span class="cap-line">See where animals and vehicles turn up</span></h2>
+          <div class="phone"><img src="assets/screens/en/heatmap.webp" width="600" height="1339" loading="eager" decoding="async" alt="Screenshot: 480+ heatmaps"></div>
+        </li><li class="card" id="checklist">
+          <h2 class="cap"><span class="cap-title">100% checklist</span><span class="cap-line">Everything that counts towards 100%</span></h2>
+          <div class="phone"><img src="assets/screens/en/checklist.webp" width="600" height="1339" loading="lazy" decoding="async" alt="Screenshot: 100% checklist"></div>
+        </li><li class="card" id="achievements">
+          <h2 class="cap"><span class="cap-title">55 achievements</span><span class="cap-line">Spoilers hidden until you tap</span></h2>
+          <div class="phone"><img src="assets/screens/en/ach.webp" width="600" height="1339" loading="lazy" decoding="async" alt="Screenshot: 55 achievements"></div>
+        </li><li class="card" id="cheats">
+          <h2 class="cap"><span class="cap-title">60+ cheat codes</span><span class="cap-line">With the exact button inputs</span></h2>
+          <div class="phone"><img src="assets/screens/en/cheats.webp" width="600" height="1339" loading="lazy" decoding="async" alt="Screenshot: 60+ cheat codes"></div>
+        </li><li class="card" id="radio">
+          <h2 class="cap"><span class="cap-title">800+ tracks</span><span class="cap-line">23 stations, open any song in your music app</span></h2>
+          <div class="phone"><img src="assets/screens/en/radio.webp" width="600" height="1339" loading="lazy" decoding="async" alt="Screenshot: 800+ tracks"></div>
+        </li><li class="card" id="offline">
+          <h2 class="cap"><span class="cap-title">No account</span><span class="cap-line">Your progress stays on your phone.</span></h2>
+          <div class="phone"><img src="assets/screens/en/lists_light.webp" width="600" height="1339" loading="lazy" decoding="async" alt="Screenshot: No account"></div>
+        </li>
+      </ol>
+      <div class="rail-ctrl">
+        <p class="count" data-count data-togo="{n} to go" data-done="That&#x27;s all nine" aria-live="polite"><span data-index>1</span><span class="of"> / 9</span> <span class="togo" data-togo-text>8 to go</span></p>
+        <button type="button" class="nav-btn" data-prev aria-label="Previous screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="nav-btn" data-next aria-label="Next screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </div>
+  </section>
+  </div>
 
   <main>
-    <h1>Guideco Leonida</h1>
-    <p class="lead">Interactive map, collectible checklists and guides, for Android and iOS.</p>
-    <ul>
-      <li><a href="/support/">Support and contact</a></li>
-      <li><a href="/privacy/">Privacy Policy</a></li>
-    </ul>
+  <section class="inside" id="features" aria-labelledby="inside-h">
+    <div class="wrap">
+      <h2 id="inside-h">What&#x27;s inside</h2>
+      <ul class="feature-list"><li><h3>Missions</h3><p>190+ story missions and side encounters, grouped by chapter, with quest giver, start location, requirements, rewards and who can start them<span class="note">Missable and time-sensitive tags, so you don&#x27;t lock yourself out of anything by accident</span></p></li><li><h3>Interactive map</h3><p>4,000+ locations across 120+ categories, from collectibles and stunt jumps to robberies, races, food spots and hidden treasures<span class="note">Search the map, filter by category and hide what you&#x27;ve already collected</span></p></li><li><h3>Heatmaps</h3><p>480+ heatmaps show where specific animals and vehicles turn up</p></li><li><h3>100% checklist</h3><p>Everything that counts towards full completion, with prerequisites and where to check it in game</p></li><li><h3>Challenges</h3><p>80 challenges to track alongside the main story</p></li><li><h3>Collectibles</h3><p>Track every set and jump straight to it on the map</p></li><li><h3>Achievements</h3><p>All 55 achievements and trophies, with how to unlock them, missable warnings and spoilers hidden until you tap</p></li><li><h3>Cheats</h3><p>60+ cheat codes with the exact button inputs and how to enter them</p></li><li><h3>Radio</h3><p>23 stations and 800+ tracks. Search by song, artist or genre and open any track in Spotify, YouTube Music or Apple Music</p></li></ul>
+      <p class="also"><strong>Also</strong> Fast search and Open / Done filters on every list · Light, dark or system theme · Fully available in English, German, French and Spanish; switch the language in Settings</p>
+    </div>
+  </section>
+
+  <section class="private" aria-labelledby="private-h">
+    <div class="wrap">
+      <h2 id="private-h">No account. Your progress stays on your phone.</h2>
+      <div class="private-facts">
+        <h3>Works offline</h3>
+        <p>The map and all guide content are built into the app</p>
+        <h3>Private</h3>
+        <p>Your progress is stored only on your device. No account, no sign-in</p>
+        <p><a href="/privacy/">Read the privacy policy</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="close" aria-labelledby="close-h">
+    <div class="wrap">
+      <img class="close-icon" src="/assets/icon.webp" width="96" height="96" alt="">
+      <h2 id="close-h">Tick things off as you play and watch your completion grow.</h2>
+      <div class="ctas ctas-dark">
+        <a class="btn-play" href="https://play.google.com/store/apps/details?id=com.noonly.leonida" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Get it on Google Play</span></a>
+        <span class="btn-soon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>App Store · coming soon</span></span>
+      </div>
+      <div class="pair" aria-hidden="true">
+        <div class="phone"><img src="assets/screens/en/missions.webp" width="600" height="1339" loading="lazy" decoding="async" alt=""></div>
+        <div class="phone"><img src="assets/screens/en/heatmap.webp" width="600" height="1339" loading="lazy" decoding="async" alt=""></div>
+      </div>
+    </div>
+  </section>
   </main>
 
-  <footer>
-    <p>Guideco Leonida is an unofficial fan app. It is not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive.</p>
-    <p><a href="/privacy/">Privacy Policy</a> · <a href="/support/">Support</a></p>
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-row">
+        <a class="brand" href="/"><img src="/assets/icon.webp" width="36" height="36" alt=""><span>Guideco Leonida</span></a>
+        <nav class="links" aria-label="Footer">
+          <a href="/support/">Support</a>
+          <a href="/privacy/">Privacy</a>
+        </nav>
+        <nav class="langs" aria-label="Language"><a href="/" hreflang="en" lang="en" title="English" aria-current="true">EN</a><a href="/de/" hreflang="de" lang="de" title="Deutsch">DE</a><a href="/fr/" hreflang="fr" lang="fr" title="Français">FR</a><a href="/es/" hreflang="es" lang="es" title="Español">ES</a></nav>
+      </div>
+      <h2 class="disc-h">Disclaimer</h2>
+      <p>Guideco Leonida is an unofficial fan-made app. It is not affiliated with, endorsed, sponsored or approved by Rockstar Games or Take-Two Interactive. Grand Theft Auto, GTA, Rockstar Games and all related names, logos, characters and places are trademarks or registered trademarks of Take-Two Interactive Software, Inc. and its subsidiaries, and are used only to describe the game this guide covers.</p><p>The app does not connect to your game, console or Rockstar account, contains no game files and does not change your save. Guide content is compiled by fans and may be incomplete, contain spoilers or be out of date after a game update.</p>
+      <p class="copy">© 2026 noonly studios</p>
+    </div>
   </footer>
 </body>
 </html>

@@ -1,23 +1,26 @@
+@font-face { font-family: "Anton"; src: url("/assets/fonts/anton.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Roboto Flex"; src: url("/assets/fonts/roboto-flex.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+
 :root {
-  --bg: #fbf8f5;
+  --bg: #FFF7FF;
   --surface: #ffffff;
-  --text: #1d1a20;
-  --muted: #5d5764;
-  --border: #e6e0e8;
-  --accent: #c2186b;
-  --accent-2: #ff7a3d;
+  --text: #1E1A24;
+  --muted: #4C4357;
+  --border: #CFC2DA;
+  --accent: #A63839;
+  --accent-2: #FFAA55;
   color-scheme: light dark;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #141118;
-    --surface: #1d1922;
-    --text: #f1ecf3;
-    --muted: #b1a8b8;
-    --border: #322b39;
-    --accent: #ff6fae;
-    --accent-2: #ffa06b;
+    --bg: #16111B;
+    --surface: #221E28;
+    --text: #E9DFEE;
+    --muted: #CFC2DA;
+    --border: #38333E;
+    --accent: #FFB3AF;
+    --accent-2: #FFAA55;
   }
 }
 
@@ -29,12 +32,12 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font: 17px/1.6 "Roboto Flex", system-ui, sans-serif;
 }
 
 .bar {
-  height: 4px;
-  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  height: 6px;
+  background: linear-gradient(90deg, #C2338F, #F2706A, #FFAA55);
 }
 
 header, main, footer {
@@ -54,10 +57,14 @@ header {
 }
 
 .brand {
-  font-weight: 700;
+  display: inline-flex; align-items: center; gap: 10px;
+  font: 24px/1 "Anton", sans-serif;
   color: var(--text);
   text-decoration: none;
 }
+.brand img { border-radius: 9px; }
+::selection { background: #FFB3AF; color: #2A0A1E; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
 
 nav a {
   color: var(--muted);
@@ -69,7 +76,7 @@ nav a:hover, nav a[aria-current="page"] { color: var(--text); }
 
 main { padding-bottom: 48px; }
 
-h1 { font-size: 2rem; line-height: 1.2; margin: 24px 0 8px; }
+h1 { font: 3rem/1.05 "Anton", sans-serif; letter-spacing: .005em; margin: 32px 0 8px; }
 h2 { font-size: 1.25rem; margin: 40px 0 8px; }
 h3 { font-size: 1.05rem; margin: 24px 0 4px; }
 
@@ -88,6 +95,7 @@ li { margin: 4px 0; }
   margin: 24px 0;
 }
 .card > :first-child { margin-top: 0; }
+.card h2 { font-size: 1.05rem; }
 .card > :last-child { margin-bottom: 0; }
 
 .table-wrap { overflow-x: auto; }

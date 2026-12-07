@@ -1,0 +1,507 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T17:44:36+00:00",
+  "title": "Design System: Guideco Leonida (website)",
+  "extensions": {
+    "colorMeta": {
+      "magenta": {
+        "role": "primary",
+        "displayName": "Sunset Magenta",
+        "canonical": "#C2338F",
+        "tonalRamp": [
+          "#3E0A2B",
+          "#5E1243",
+          "#86205F",
+          "#A82A7A",
+          "#C2338F",
+          "#DE6BB2",
+          "#F3B2D9",
+          "#FDE6F3"
+        ]
+      },
+      "coral": {
+        "role": "primary",
+        "displayName": "Sunset Coral",
+        "canonical": "#F2706A",
+        "tonalRamp": [
+          "#4A1410",
+          "#73241F",
+          "#A63A34",
+          "#D2554F",
+          "#F2706A",
+          "#F79B96",
+          "#FCC6C2",
+          "#FFEDEB"
+        ]
+      },
+      "orange": {
+        "role": "primary",
+        "displayName": "Sunset Orange",
+        "canonical": "#FFAA55",
+        "tonalRamp": [
+          "#4A2700",
+          "#733F00",
+          "#9E5A0A",
+          "#D07E26",
+          "#FFAA55",
+          "#FFC48A",
+          "#FFDDBD",
+          "#FFF4EA"
+        ]
+      },
+      "brick": {
+        "role": "secondary",
+        "displayName": "Brick",
+        "canonical": "#A63839",
+        "tonalRamp": [
+          "#410005",
+          "#660610",
+          "#862024",
+          "#A63839",
+          "#C8504F",
+          "#EB6967",
+          "#FFB3AF",
+          "#FFDAD7"
+        ]
+      },
+      "pink": {
+        "role": "secondary",
+        "displayName": "Blush Pink",
+        "canonical": "#FFB3AF",
+        "tonalRamp": [
+          "#410005",
+          "#660610",
+          "#862024",
+          "#A63839",
+          "#EB6967",
+          "#FF8A85",
+          "#FFB3AF",
+          "#FFDAD7"
+        ]
+      },
+      "peach": {
+        "role": "tertiary",
+        "displayName": "Peach",
+        "canonical": "#FFF4EA",
+        "tonalRamp": [
+          "#4A2700",
+          "#733F00",
+          "#D07E26",
+          "#FFAA55",
+          "#FFC48A",
+          "#FFDDBD",
+          "#FFEBD8",
+          "#FFF4EA"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#2A0A1E",
+        "tonalRamp": [
+          "#14040E",
+          "#2A0A1E",
+          "#451A35",
+          "#62304F",
+          "#82506D",
+          "#A67A93",
+          "#CDB0C0",
+          "#F2E6EC"
+        ]
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "App Night",
+        "canonical": "#16111B",
+        "tonalRamp": [
+          "#0E0B12",
+          "#16111B",
+          "#221E28",
+          "#38333E",
+          "#4C4357",
+          "#7D7389",
+          "#CFC2DA",
+          "#E9DFEE"
+        ]
+      },
+      "night-2": {
+        "role": "neutral",
+        "displayName": "Night Raised",
+        "canonical": "#221E28",
+        "tonalRamp": [
+          "#0E0B12",
+          "#16111B",
+          "#221E28",
+          "#38333E",
+          "#4C4357",
+          "#7D7389",
+          "#CFC2DA",
+          "#E9DFEE"
+        ]
+      },
+      "night-line": {
+        "role": "neutral",
+        "displayName": "Night Line",
+        "canonical": "#38333E",
+        "tonalRamp": [
+          "#0E0B12",
+          "#16111B",
+          "#221E28",
+          "#38333E",
+          "#4C4357",
+          "#7D7389",
+          "#CFC2DA",
+          "#E9DFEE"
+        ]
+      },
+      "phone-frame": {
+        "role": "neutral",
+        "displayName": "Phone Black",
+        "canonical": "#0E0B12",
+        "tonalRamp": [
+          "#0E0B12",
+          "#16111B",
+          "#221E28",
+          "#38333E",
+          "#4C4357",
+          "#7D7389",
+          "#CFC2DA",
+          "#E9DFEE"
+        ]
+      },
+      "lilac": {
+        "role": "neutral",
+        "displayName": "Lilac",
+        "canonical": "#E9DFEE",
+        "tonalRamp": [
+          "#1E1A24",
+          "#332E39",
+          "#4C4357",
+          "#7D7389",
+          "#CFC2DA",
+          "#E0D7E5",
+          "#E9DFEE",
+          "#FFF7FF"
+        ]
+      },
+      "lilac-2": {
+        "role": "neutral",
+        "displayName": "Lilac Mist",
+        "canonical": "#CFC2DA",
+        "tonalRamp": [
+          "#1E1A24",
+          "#332E39",
+          "#4C4357",
+          "#7D7389",
+          "#CFC2DA",
+          "#E0D7E5",
+          "#E9DFEE",
+          "#FFF7FF"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#FFF7FF",
+        "tonalRamp": [
+          "#1E1A24",
+          "#332E39",
+          "#4C4357",
+          "#7D7389",
+          "#CFC2DA",
+          "#E9DFEE",
+          "#FAF0FF",
+          "#FFF7FF"
+        ]
+      },
+      "on-paper": {
+        "role": "neutral",
+        "displayName": "Paper Ink",
+        "canonical": "#1E1A24",
+        "tonalRamp": [
+          "#1E1A24",
+          "#332E39",
+          "#4C4357",
+          "#7D7389",
+          "#CFC2DA",
+          "#E9DFEE",
+          "#FAF0FF",
+          "#FFF7FF"
+        ]
+      },
+      "plum": {
+        "role": "neutral",
+        "displayName": "Plum",
+        "canonical": "#4C4357",
+        "tonalRamp": [
+          "#1E1A24",
+          "#332E39",
+          "#4C4357",
+          "#7D7389",
+          "#CFC2DA",
+          "#E9DFEE",
+          "#FAF0FF",
+          "#FFF7FF"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#1E1A24",
+          "#332E39",
+          "#4C4357",
+          "#7D7389",
+          "#CFC2DA",
+          "#E9DFEE",
+          "#FAF0FF",
+          "#FFFFFF"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline only, two balanced lines."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings and the closing line."
+      },
+      "title-display": {
+        "displayName": "Title (Anton)",
+        "purpose": "Feature-list headings in blush pink on night."
+      },
+      "caption-number": {
+        "displayName": "Caption number",
+        "purpose": "Number-led title above each phone in the rail."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Bold Roboto Flex subheads on paper, in brick."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Hero paragraph, max 560px."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All running text; 46-60ch measures."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Caption lines, counter, button text."
+      }
+    },
+    "gradients": [
+      {
+        "name": "hero-magenta",
+        "value": "linear-gradient(180deg, #C2338F 0%, #C43A7D 55%, #C43C6E 100%)",
+        "purpose": "Hero ground under white text."
+      },
+      {
+        "name": "rail-sunset",
+        "value": "linear-gradient(180deg, rgba(196,60,110,0) 0%, #F2706A 45%, #FFAA55 100%)",
+        "purpose": "Behind the phones only, starting below the caption row."
+      },
+      {
+        "name": "close-sunset",
+        "value": "linear-gradient(115deg, #E85A74 0%, #F2706A 45%, #FFAA55 100%)",
+        "purpose": "Closing CTA band; ink text."
+      },
+      {
+        "name": "legal-strip",
+        "value": "linear-gradient(90deg, #C2338F, #F2706A, #FFAA55)",
+        "purpose": "6px top strip on legal pages."
+      }
+    ],
+    "shadows": [
+      {
+        "name": "phone",
+        "value": "0 26px 40px -18px rgba(0,0,0,.6), 0 2px 0 rgba(255,255,255,.08) inset",
+        "purpose": "Every phone frame."
+      },
+      {
+        "name": "button-play",
+        "value": "0 10px 24px -10px rgba(0,0,0,.7)",
+        "purpose": "Primary button at rest."
+      },
+      {
+        "name": "button-play-hover",
+        "value": "0 16px 30px -12px rgba(0,0,0,.75)",
+        "purpose": "Primary button lifted."
+      },
+      {
+        "name": "icon-lg",
+        "value": "0 18px 34px -16px rgba(0,0,0,.6)",
+        "purpose": "Closing-band app icon."
+      },
+      {
+        "name": "icon-sm",
+        "value": "0 4px 12px -4px rgba(0,0,0,.45)",
+        "purpose": "Brand-bar app icon."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-lift",
+        "value": "cubic-bezier(.16, 1, .3, 1) .25s",
+        "purpose": "Primary button lift and shadow."
+      },
+      {
+        "name": "control-fade",
+        "value": ".2s",
+        "purpose": "Rail button background and disabled opacity."
+      },
+      {
+        "name": "pinned-rail",
+        "value": "scroll-driven translate3d, rAF-throttled",
+        "purpose": "Vertical scroll moves the rail sideways under a pinned 100svh hero; only at >=900x760 without reduced motion."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transition: none",
+        "purpose": "All transitions off; rail falls back to native swipe."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "pinned",
+        "value": "min-width 900px and min-height 760px"
+      },
+      {
+        "name": "md",
+        "value": "max-width 899px"
+      },
+      {
+        "name": "sm",
+        "value": "max-width 600px"
+      },
+      {
+        "name": "xs",
+        "value": "max-width 480px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Google Play Button",
+      "kind": "button",
+      "refersTo": "button-play",
+      "description": "The one primary action: night fill, lifts on hover.",
+      "html": "<div class=\"ds-ground\"><a class=\"ds-btn ds-btn-play\" href=\"#\"><svg class=\"ds-ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3v12m0 0-5-5m5 5 5-5M5 20h14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg><span>Get it on Google Play</span></a></div>",
+      "css": ":host{--magenta:#C2338F;--coral:#F2706A;--orange:#FFAA55;--peach:#FFF4EA;--pink:#FFB3AF;--ink:#2A0A1E;--night:#16111B;--night-line:#38333E;--lilac:#E9DFEE;--lilac-2:#CFC2DA;--paper:#FFF7FF;--brick:#A63839;--display:\"Anton\",\"Roboto Flex\",sans-serif;--text:\"Roboto Flex\",system-ui,sans-serif;font-family:var(--text);} .ds-ico{width:22px;height:22px;flex:none} .ds-btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:12px 20px;border-radius:16px;font:700 17px/1.2 var(--text);text-decoration:none;white-space:nowrap} .ds-ground{background:var(--magenta);padding:24px} .ds-btn-play{background:var(--night);color:#fff;box-shadow:0 10px 24px -10px rgba(0,0,0,.7);transition:transform .25s cubic-bezier(.16,1,.3,1),box-shadow .25s cubic-bezier(.16,1,.3,1)} .ds-btn-play:hover{transform:translateY(-2px);box-shadow:0 16px 30px -12px rgba(0,0,0,.75)} .ds-btn-play:active{transform:translateY(0)} .ds-btn-play:focus-visible{outline:3px solid var(--peach);outline-offset:3px}"
+    },
+    {
+      "name": "Coming Soon Pill",
+      "kind": "chip",
+      "refersTo": "button-soon",
+      "description": "Non-interactive dashed placeholder for the App Store.",
+      "html": "<div class=\"ds-ground\"><span class=\"ds-btn ds-btn-soon\"><svg class=\"ds-ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"8.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M12 7.5V12l3 2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg><span>App Store · coming soon</span></span></div>",
+      "css": ":host{--magenta:#C2338F;--coral:#F2706A;--orange:#FFAA55;--peach:#FFF4EA;--pink:#FFB3AF;--ink:#2A0A1E;--night:#16111B;--night-line:#38333E;--lilac:#E9DFEE;--lilac-2:#CFC2DA;--paper:#FFF7FF;--brick:#A63839;--display:\"Anton\",\"Roboto Flex\",sans-serif;--text:\"Roboto Flex\",system-ui,sans-serif;font-family:var(--text);} .ds-ico{width:22px;height:22px;flex:none} .ds-btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:12px 20px;border-radius:16px;font:700 17px/1.2 var(--text);text-decoration:none;white-space:nowrap} .ds-ground{background:var(--magenta);padding:24px;color:#fff} .ds-btn-soon{border:2px dashed rgba(255,255,255,.75);font-weight:600;cursor:default}"
+    },
+    {
+      "name": "Language Switch",
+      "kind": "nav",
+      "refersTo": "lang-switch-current",
+      "description": "Pill outline holding the four languages; current one filled.",
+      "html": "<div class=\"ds-ground\"><nav class=\"ds-langs\"><a href=\"#\" aria-current=\"true\">EN</a><a href=\"#\">DE</a><a href=\"#\">FR</a><a href=\"#\">ES</a></nav></div>",
+      "css": ":host{--magenta:#C2338F;--coral:#F2706A;--orange:#FFAA55;--peach:#FFF4EA;--pink:#FFB3AF;--ink:#2A0A1E;--night:#16111B;--night-line:#38333E;--lilac:#E9DFEE;--lilac-2:#CFC2DA;--paper:#FFF7FF;--brick:#A63839;--display:\"Anton\",\"Roboto Flex\",sans-serif;--text:\"Roboto Flex\",system-ui,sans-serif;font-family:var(--text);} .ds-ground{background:var(--magenta);padding:24px;color:#fff} .ds-langs{display:inline-flex;border:1.5px solid rgba(255,255,255,.55);border-radius:999px;padding:3px} .ds-langs a{color:inherit;font:700 13px/1.4 var(--text);letter-spacing:.06em;text-decoration:none;padding:4px 9px;border-radius:999px} .ds-langs a[aria-current]{background:#fff;color:var(--magenta)} .ds-langs a:not([aria-current]):hover{background:rgba(255,255,255,.18)} .ds-langs a:focus-visible{outline:3px solid var(--peach);outline-offset:3px}"
+    },
+    {
+      "name": "Rail Controls",
+      "kind": "nav",
+      "refersTo": "nav-btn",
+      "description": "Counter with remainder plus round prev/next buttons.",
+      "html": "<div class=\"ds-ground\"><div class=\"ds-ctrl\"><p class=\"ds-count\">1<span class=\"ds-of\"> / 9</span> <span class=\"ds-togo\">8 to go</span></p><button class=\"ds-nav\" disabled aria-label=\"Previous\"><svg viewBox=\"0 0 24 24\"><path d=\"M15 5l-7 7 7 7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><button class=\"ds-nav\" aria-label=\"Next\"><svg viewBox=\"0 0 24 24\"><path d=\"M9 5l7 7-7 7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button></div></div>",
+      "css": ":host{--magenta:#C2338F;--coral:#F2706A;--orange:#FFAA55;--peach:#FFF4EA;--pink:#FFB3AF;--ink:#2A0A1E;--night:#16111B;--night-line:#38333E;--lilac:#E9DFEE;--lilac-2:#CFC2DA;--paper:#FFF7FF;--brick:#A63839;--display:\"Anton\",\"Roboto Flex\",sans-serif;--text:\"Roboto Flex\",system-ui,sans-serif;font-family:var(--text);} .ds-ground{background:var(--magenta);padding:24px;color:#fff} .ds-ctrl{display:flex;align-items:center;gap:10px} .ds-count{margin:0 8px 0 0;font:700 15px/1.3 var(--text);font-variant-numeric:tabular-nums} .ds-of{font-weight:500} .ds-togo{margin-left:6px;color:var(--peach)} .ds-nav{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:0;background:rgba(22,17,27,.85);color:#fff;cursor:pointer;transition:background .2s,opacity .2s} .ds-nav svg{width:22px;height:22px} .ds-nav:hover{background:var(--night)} .ds-nav:disabled{opacity:.35;cursor:default} .ds-nav:focus-visible{outline:3px solid var(--peach);outline-offset:3px}"
+    },
+    {
+      "name": "Captioned Phone",
+      "kind": "custom",
+      "refersTo": "phone",
+      "description": "Signature: number-led Anton caption over a real app screen in a near-black bezel, on the sunset.",
+      "html": "<div class=\"ds-ground\"><div class=\"ds-card\"><h2 class=\"ds-cap\"><span class=\"ds-cap-title\">4,000+ locations</span><span class=\"ds-cap-line\">Interactive map with 120+ categories</span></h2><div class=\"ds-phone\"><div class=\"ds-screen\"></div></div></div></div>",
+      "css": ":host{--magenta:#C2338F;--coral:#F2706A;--orange:#FFAA55;--peach:#FFF4EA;--pink:#FFB3AF;--ink:#2A0A1E;--night:#16111B;--night-line:#38333E;--lilac:#E9DFEE;--lilac-2:#CFC2DA;--paper:#FFF7FF;--brick:#A63839;--display:\"Anton\",\"Roboto Flex\",sans-serif;--text:\"Roboto Flex\",system-ui,sans-serif;font-family:var(--text);} .ds-ground{background:linear-gradient(180deg,var(--magenta) 0,var(--magenta) 110px,var(--coral) 260px,var(--orange) 100%);padding:24px;color:#fff} .ds-card{width:200px} .ds-cap{display:flex;flex-direction:column;gap:4px;margin:0;padding-bottom:12px;font-weight:400} .ds-cap-title{font:25px/1.05 var(--display);letter-spacing:.01em} .ds-cap-line{font:700 15px/1.3 var(--text)} .ds-phone{aspect-ratio:600/1339;padding:7px;border-radius:34px;background:#0E0B12;box-shadow:0 26px 40px -18px rgba(0,0,0,.6),0 2px 0 rgba(255,255,255,.08) inset} .ds-screen{width:100%;height:100%;border-radius:27px;background:linear-gradient(180deg,#16111B 0,#16111B 30%,#221E28 30%,#221E28 60%,#16111B 60%)}"
+    },
+    {
+      "name": "Feature Row",
+      "kind": "card",
+      "refersTo": "title-display",
+      "description": "Hairline-topped feature entry on night: pink Anton title, lilac-mist body, optional note.",
+      "html": "<div class=\"ds-ground\"><div class=\"ds-feat\"><h3>Missions</h3><p>190+ story missions and side encounters, grouped by chapter<span class=\"ds-note\">Missable and time-sensitive tags</span></p></div></div>",
+      "css": ":host{--magenta:#C2338F;--coral:#F2706A;--orange:#FFAA55;--peach:#FFF4EA;--pink:#FFB3AF;--ink:#2A0A1E;--night:#16111B;--night-line:#38333E;--lilac:#E9DFEE;--lilac-2:#CFC2DA;--paper:#FFF7FF;--brick:#A63839;--display:\"Anton\",\"Roboto Flex\",sans-serif;--text:\"Roboto Flex\",system-ui,sans-serif;font-family:var(--text);} .ds-ground{background:var(--night);padding:24px} .ds-feat{border-top:1px solid var(--night-line);padding:24px 0 32px;max-width:360px} .ds-feat h3{margin:0 0 8px;font:30px/1.1 var(--display);letter-spacing:.01em;color:var(--pink)} .ds-feat p{margin:0;font:400 17px/1.55 var(--text);color:var(--lilac-2)} .ds-note{display:block;margin-top:8px;color:#FFB688}"
+    },
+    {
+      "name": "Privacy Fact",
+      "kind": "custom",
+      "refersTo": "title",
+      "description": "Brick subhead and plum body on paper, with a brick link.",
+      "html": "<div class=\"ds-ground\"><h3>Works offline</h3><p>The map and all guide content are built into the app</p><a href=\"#\">Read the privacy policy</a></div>",
+      "css": ":host{--magenta:#C2338F;--coral:#F2706A;--orange:#FFAA55;--peach:#FFF4EA;--pink:#FFB3AF;--ink:#2A0A1E;--night:#16111B;--night-line:#38333E;--lilac:#E9DFEE;--lilac-2:#CFC2DA;--paper:#FFF7FF;--brick:#A63839;--display:\"Anton\",\"Roboto Flex\",sans-serif;--text:\"Roboto Flex\",system-ui,sans-serif;font-family:var(--text);} .ds-ground{background:var(--paper);padding:24px;color:#1E1A24} .ds-ground h3{margin:0;font:700 20px/1.3 var(--text);color:var(--brick)} .ds-ground p{margin:6px 0 0;font:400 18px/1.55 var(--text);color:#4C4357;max-width:46ch} .ds-ground a{display:inline-block;margin-top:14px;color:var(--brick);font-weight:700;text-underline-offset:.2em;text-decoration-thickness:1.5px} .ds-ground a:focus-visible{outline:3px solid var(--brick);outline-offset:3px;border-radius:6px}"
+    },
+    {
+      "name": "Legal Card",
+      "kind": "card",
+      "refersTo": "legal-card",
+      "description": "Read-mode container on the privacy and support pages; flat, light or dark by system.",
+      "html": "<div class=\"ds-ground\"><div class=\"ds-lcard\"><h2>Contact</h2><p>Questions or bugs? Write to us and we reply within a few days.</p></div></div>",
+      "css": ".ds-ground{--bg:#FFF7FF;--surface:#fff;--text:#1E1A24;--muted:#4C4357;--border:#CFC2DA;background:var(--bg);padding:24px;font:17px/1.6 \"Roboto Flex\",system-ui,sans-serif;color:var(--text)} @media (prefers-color-scheme:dark){.ds-ground{--bg:#16111B;--surface:#221E28;--text:#E9DFEE;--muted:#CFC2DA;--border:#38333E}} .ds-lcard{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px 20px} .ds-lcard h2{margin:0 0 8px;font-size:1.05rem} .ds-lcard p{margin:0;color:var(--muted)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Store Strip, Made Physical",
+    "overview": "**Creative North Star: \"The Store Strip, Made Physical\"**\n\nThe site is not a new world. It is the Android app's Sunset Material 3 identity (magenta into coral into orange, the near-black app surface, brick as the light-theme primary, Anton over Roboto Flex) carried onto the web. The real app screens carry the page: they sit in near-black phone frames on a sunset ground, captioned by a big Anton number and one bold line, exactly like the store screenshots. Everything around them is there to frame those screens, state the facts plainly, and send the visitor to Google Play.\n\nThe page moves through four grounds in a fixed order: magenta hero with the sunset rising behind the phones, the dark app surface for the feature list, paper for the offline and privacy promise, and the full sunset band for the closing call to action, ending on a darker-than-night footer. Density is generous; headlines are loud and condensed, body text is calm and readable. The legal pages (`/privacy/`, `/support/`) are a Read-mode variant of the same world: one narrow column, light or dark by system preference, the sunset reduced to a 6px strip at the top.\n\nConfirmed rejections, from PRODUCT.md's brand commitments: no game key art, logos or official imagery; no invented ratings, reviews or download counts.",
+    "keyCharacteristics": [
+      "Real app screens in near-black phone frames are the hero material, never mockups or illustrations.",
+      "Anton for every headline and every number; Roboto Flex for everything read.",
+      "Sunset gradients are structural grounds, not decoration on components.",
+      "White text only ever sits on magenta or dark grounds; the coral-to-orange end carries ink.",
+      "Soft, negative-spread drop shadows under objects that physically float (phones, icons, the primary button)."
+    ],
+    "rules": [
+      {
+        "name": "The White-Stays-On-Magenta Rule",
+        "body": "White text sits on magenta or night, never on coral or orange. Where the sunset continues below text, it starts only below the caption row (`top: lane + caption + 24px`), and the closing band switches its text to ink.",
+        "section": "colors"
+      },
+      {
+        "name": "The Borrowed Palette Rule",
+        "body": "Every hue comes from the app's Color.kt. New colors are not invented for the web; a new need is met by an existing app role.",
+        "section": "colors"
+      },
+      {
+        "name": "The Numbers-In-Anton Rule",
+        "body": "Every quantity the page promises (190+, 4,000+, 480+, 55, 60+, 800+) is set in Anton. Numbers are the proof; they get the display face.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Display Face Rule",
+        "body": "Anton never drops below 21px (the narrow-screen wordmark) and never sets body copy; Roboto Flex never sets a headline.",
+        "section": "typography"
+      },
+      {
+        "name": "The Only-What-Floats Rule",
+        "body": "Shadows belong to phones, app icons and the primary button. Text, dividers, list rows and legal cards stay flat.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** take every color from the app's Sunset palette in Color.kt and every face from Type.kt (Anton, Roboto Flex).",
+      "**Do** show real app screens in the phone frame (7px bezel, 34px / 27px radii) with a number-led Anton caption.",
+      "**Do** keep white text on magenta or night, and switch to ink (#2A0A1E) on the coral-to-orange band.",
+      "**Do** use the soft negative-spread shadows only on phones, app icons and the primary button.",
+      "**Do** keep the legal pages plain: one 46rem column, system light/dark, the sunset only as the 6px top strip.",
+      "**Do** respect reduced motion: no pinned scroll rail and no transitions when it is set."
+    ],
+    "donts": [
+      "**Don't** use game key art, logos or official imagery anywhere; the app's own screens and icon are the only imagery.",
+      "**Don't** put white text on coral or orange.",
+      "**Don't** set body text or small labels in Anton, or headlines in Roboto Flex.",
+      "**Don't** use hard offset shadows, glows or shadows on flat text and rows.",
+      "**Don't** put tracked uppercase kickers above headlines; the only uppercase label is the footer's disclaimer heading.",
+      "**Don't** add ratings, review stars, download counts or testimonials that do not exist."
+    ]
+  }
+}

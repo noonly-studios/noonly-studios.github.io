@@ -1,0 +1,62 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "*",
+        "files": [
+          "assets/site.css"
+        ],
+        "createdAt": "2026-12-07T17:32:42.421Z",
+        "reason": "Claude: Roboto Flex is the app's own text face; the user asked for the app's styles (PRODUCT.md Brand Commitments)"
+      },
+      {
+        "rule": "overused-font",
+        "value": "*",
+        "files": [
+          "style.css"
+        ],
+        "createdAt": "2026-12-07T17:32:42.434Z",
+        "reason": "Claude: Roboto Flex is the app's own text face; the user asked for the app's styles (PRODUCT.md Brand Commitments)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-07T17:32:42.447Z",
+        "reason": "Claude: false positive on section.private; its .wrap child carries the gutter padding and the section has 80px+ vertical padding (checked in mobile and desktop captures)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "de/index.html"
+        ],
+        "createdAt": "2026-12-07T17:32:42.460Z",
+        "reason": "Claude: false positive on section.private; its .wrap child carries the gutter padding and the section has 80px+ vertical padding (checked in mobile and desktop captures)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "fr/index.html"
+        ],
+        "createdAt": "2026-12-07T17:32:42.473Z",
+        "reason": "Claude: false positive on section.private; its .wrap child carries the gutter padding and the section has 80px+ vertical padding (checked in mobile and desktop captures)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "es/index.html"
+        ],
+        "createdAt": "2026-12-07T17:32:42.486Z",
+        "reason": "Claude: false positive on section.private; its .wrap child carries the gutter padding and the section has 80px+ vertical padding (checked in mobile and desktop captures)"
+      }
+    ]
+  }
+}
