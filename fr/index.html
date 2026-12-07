@@ -43,7 +43,7 @@
       </div>
     </div>
     <div class="rail-wrap">
-      <ol class="rail" data-rail aria-label="Écrans de l’appli">
+      <ol class="rail" data-rail tabindex="0" aria-label="Écrans de l’appli">
         <li class="card" id="map">
           <h2 class="cap"><span class="cap-title">4 000+ lieux</span><span class="cap-line">Carte interactive, plus de 120 catégories</span></h2>
           <div class="phone"><img src="../assets/screens/fr/map.webp" width="600" height="1339" loading="eager" decoding="async" alt="Capture d’écran: 4 000+ lieux"></div>
@@ -73,11 +73,7 @@
           <div class="phone"><img src="../assets/screens/fr/lists_light.webp" width="600" height="1339" loading="lazy" decoding="async" alt="Capture d’écran: Pas de compte"></div>
         </li>
       </ol>
-      <div class="rail-ctrl">
-        <p class="count" data-count data-togo="encore {n}" data-done="Les neuf, c’est vu" aria-live="polite"><span data-index>1</span><span class="of"> / 9</span> <span class="togo" data-togo-text>encore 8</span></p>
-        <button type="button" class="nav-btn" data-prev aria-label="Écran précédent"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        <button type="button" class="nav-btn" data-next aria-label="Écran suivant"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      </div>
+      <div class="scroller" data-scroller aria-hidden="true"><div class="thumb" data-thumb></div></div>
     </div>
   </section>
 

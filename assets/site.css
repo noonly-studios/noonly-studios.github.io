@@ -124,7 +124,7 @@ h1 {
   grid-template-columns: minmax(0, 1fr);
   grid-template-rows: auto 1fr;
 }
-.rail-wrap { --lane: 52px; }
+.rail-wrap { --lane: 36px; }
 /* The sunset runs behind the phones only, below the caption row, so white text stays on magenta. */
 .rail-wrap::before {
   content: ""; position: absolute; left: 0; right: 0; bottom: 0;
@@ -132,28 +132,35 @@ h1 {
   background: linear-gradient(180deg, rgba(196, 60, 110, 0) 0%, #F2706A 45%, var(--orange) 100%);
   pointer-events: none;
 }
-.rail, .rail-ctrl { position: relative; z-index: 1; }
-.rail-ctrl {
+.rail, .scroller { position: relative; z-index: 1; }
+/* Scroll indicator: a thin track above the captions, so it shows in the first viewport.
+   The thumb's width is the visible share of the rail; drag it or click the track to move. */
+.scroller {
   grid-row: 1;
-  z-index: 2;
-  display: flex; align-items: center; justify-content: flex-end; gap: 10px;
-  padding: 0 var(--gutter) 10px;
+  height: var(--lane);
+  margin: 0 var(--gutter);
+  display: flex; align-items: center;
+  cursor: pointer;
+  touch-action: none;
 }
-.count { margin-right: 8px; font-weight: 700; font-size: 15px; font-variant-numeric: tabular-nums; }
-.count .of { font-weight: 500; }
-.count .togo { margin-left: 6px; color: var(--peach); }
-.nav-btn {
-  width: 44px; height: 44px; border-radius: 50%;
-  display: grid; place-items: center;
-  border: 0; background: rgba(22, 17, 27, .85); color: #fff; cursor: pointer;
-  transition: background .2s, opacity .2s;
+.scroller::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 50%;
+  height: 4px; margin-top: -2px; border-radius: 999px;
+  background: rgba(255, 255, 255, .3);
 }
-.nav-btn svg { width: 22px; height: 22px; }
-.nav-btn:hover { background: var(--night); }
-.nav-btn:disabled { opacity: .35; cursor: default; }
+.thumb {
+  position: relative;
+  height: 8px; border-radius: 999px;
+  background: #fff;
+  box-shadow: 0 2px 6px -2px rgba(0, 0, 0, .35);
+  cursor: grab;
+  transition: height .2s cubic-bezier(.16, 1, .3, 1);
+}
+.scroller:hover .thumb, .scroller.dragging .thumb { height: 10px; }
+.scroller.dragging .thumb { cursor: grabbing; }
+.scroller[hidden] { display: none; }
+.rail:focus-visible { outline: 3px solid #fff; outline-offset: -3px; border-radius: 8px; }
 
-.rail-ctrl { height: var(--lane); padding-bottom: 8px; }
-.rail-ctrl .nav-btn { width: 40px; height: 40px; }
 .rail {
   grid-row: 2;
   list-style: none; padding: 0 var(--gutter); margin: 0;
@@ -259,7 +266,6 @@ h1 {
   .close .wrap { grid-template-columns: 1fr; }
   .pair { display: none; }
   .close-icon { grid-row: auto; width: 72px; height: 72px; border-radius: 18px; }
-  .count { margin-right: auto; }
 }
 @media (max-width: 480px) {
   .bar { gap: 12px; padding-top: 18px; }

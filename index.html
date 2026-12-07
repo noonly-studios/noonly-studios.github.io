@@ -43,7 +43,7 @@
       </div>
     </div>
     <div class="rail-wrap">
-      <ol class="rail" data-rail aria-label="App screens">
+      <ol class="rail" data-rail tabindex="0" aria-label="App screens">
         <li class="card" id="map">
           <h2 class="cap"><span class="cap-title">4,000+ locations</span><span class="cap-line">Interactive map with 120+ categories</span></h2>
           <div class="phone"><img src="assets/screens/en/map.webp" width="600" height="1339" loading="eager" decoding="async" alt="Screenshot: 4,000+ locations"></div>
@@ -73,11 +73,7 @@
           <div class="phone"><img src="assets/screens/en/lists_light.webp" width="600" height="1339" loading="lazy" decoding="async" alt="Screenshot: No account"></div>
         </li>
       </ol>
-      <div class="rail-ctrl">
-        <p class="count" data-count data-togo="{n} to go" data-done="That&#x27;s all nine" aria-live="polite"><span data-index>1</span><span class="of"> / 9</span> <span class="togo" data-togo-text>8 to go</span></p>
-        <button type="button" class="nav-btn" data-prev aria-label="Previous screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        <button type="button" class="nav-btn" data-next aria-label="Next screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      </div>
+      <div class="scroller" data-scroller aria-hidden="true"><div class="thumb" data-thumb></div></div>
     </div>
   </section>
 

@@ -93,11 +93,10 @@ components:
     height: "52px"
   button-soon-on-sunset:
     textColor: "{colors.ink}"
-  nav-btn:
-    backgroundColor: "{colors.night}"
-    textColor: "{colors.white}"
+  rail-scroller:
+    backgroundColor: "{colors.white}"
     rounded: "{rounded.pill}"
-    size: "40px"
+    height: "8px"
   lang-switch-current:
     backgroundColor: "{colors.white}"
     textColor: "{colors.magenta}"
@@ -149,10 +148,10 @@ A warm sunset spectrum over a violet-tinted near-black, with one paper ground an
 - **Blush Pink** (pink): the app's dark-theme primary. Feature-list headings on night, text selection background, and the legal pages' accent in dark mode.
 
 ### Tertiary
-- **Peach** (peach): small supporting lines on magenta (the "Unofficial fan app · Free with ads" line, the rail's "8 to go" remainder) and the default focus ring on dark grounds.
+- **Peach** (peach): small supporting lines on magenta (the "Unofficial fan app · Free with ads" line) and the default focus ring on dark grounds.
 
 ### Neutral
-- **App Night** (night): the app's dark surface. Feature section ground, primary button fill, and rail control buttons (at 85% opacity, solid on hover).
+- **App Night** (night): the app's dark surface. Feature section ground and primary button fill.
 - **Night Raised** (night-2): the dark legal-page card surface.
 - **Night Line** (night-line): 1px dividers and borders on dark grounds (feature rows, the "Also" row, footer rule, footer language switch).
 - **Phone Black** (phone-frame): the bezel of every phone frame, a step darker than night so screens in dark mode still read as a device.
@@ -182,7 +181,7 @@ A warm sunset spectrum over a violet-tinted near-black, with one paper ground an
 - **Title** (Roboto Flex 700, 20px, 1.3): subheads on paper, in brick.
 - **Lead** (Roboto Flex 400, clamp(18px, 1.5vw, 21px), 1.45): the hero paragraph, max 560px.
 - **Body** (Roboto Flex 400, 17px, 1.55): all running text; feature descriptions capped at 60ch, privacy facts at 46ch (18px).
-- **Label** (Roboto Flex 700, 15px, 1.3): the caption line under each number, the counter, button text (17px).
+- **Label** (Roboto Flex 700, 15px, 1.3): the caption line under each number, button text (17px).
 
 ### Named Rules
 **The Numbers-In-Anton Rule.** Every quantity the page promises (190+, 4,000+, 480+, 55, 60+, 800+) is set in Anton. Numbers are the proof; they get the display face.
@@ -193,7 +192,7 @@ A warm sunset spectrum over a violet-tinted near-black, with one paper ground an
 
 Content sits in a 1240px column with a fluid gutter (clamp(16px, 4.4vw, 64px)) on every section. Sections breathe with 80–140px vertical padding, fluid with viewport width.
 
-The hero is a three-row grid: brand bar, intro (headline left at 1.1fr, pitch right at 1fr, bottom-aligned), and the rail. On screens at least 900×760 without reduced motion, the hero pins at 100svh and vertical scroll translates the rail sideways; the page's height grows by exactly the rail's overflow. Card width in that mode derives from available height so the phones always fit the viewport. Everywhere else the rail is a native horizontal strip with mandatory scroll-snap, cards at min(72vw, 280px), and prev/next buttons.
+The hero is a three-row grid: brand bar, intro (headline left at 1.1fr, pitch right at 1fr, bottom-aligned), and the rail. The rail is a native horizontal strip on every screen, with mandatory scroll-snap and cards at min(72vw, 280px). Vertical scrolling is never captured. A scroll indicator sits in a 36px lane above the captions, so it shows in the first viewport.
 
 Feature list: three columns, two below 900px, one below 600px. Privacy band: 1.25fr / 1fr, one column below 600px. Closing band: icon, line and buttons on the left, a tilted phone pair on the right; the pair drops below 600px. Below 480px, buttons go full width and the brand bar tightens.
 
@@ -214,7 +213,7 @@ Depth comes from grounds first (magenta, night, paper, sunset, footer) and from 
 
 ## Shapes
 
-Rounded Material 3 Expressive geometry, taken from the app: generous radii on everything a finger would touch (16px buttons), full pills for the language switch and round 40–44px icon buttons, and device-true radii on phones (34px bezel, 27px screen). App icons follow the launcher squircle feel at 10–24px depending on size. Dividers are hairlines (1px night-line); the one dashed stroke (2px) marks the not-yet-available App Store pill as a placeholder. The closing band's two phones tilt -8deg and 7deg; nothing else rotates.
+Rounded Material 3 Expressive geometry, taken from the app: generous radii on everything a finger would touch (16px buttons), full pills for the language switch and device-true radii on phones (34px bezel, 27px screen). App icons follow the launcher squircle feel at 10–24px depending on size. Dividers are hairlines (1px night-line); the one dashed stroke (2px) marks the not-yet-available App Store pill as a placeholder. The closing band's two phones tilt -8deg and 7deg; nothing else rotates.
 
 ## Components
 
@@ -227,7 +226,7 @@ Rounded Material 3 Expressive geometry, taken from the app: generous radii on ev
 ### Navigation
 - **Brand bar:** app icon plus the wordmark in Anton (26px), text links in Roboto Flex 600 with underline on hover, and the language switch.
 - **Language switch:** a 1.5px pill outline holding EN/DE/FR/ES at 13px bold, 0.06em tracking; the current language is a filled pill (white with magenta text on the hero, lilac with night text in the footer).
-- **Rail controls:** round 40px buttons, night at 85% opacity, chevron SVGs; disabled at 35% opacity. The counter reads "1 / 9" in tabular figures with the remainder in peach.
+- **Rail scroll indicator:** a 4px white track at 30% opacity with a white 8px pill thumb (10px on hover or drag). The thumb's width is the visible share of the rail. Drag the thumb or click the track to move the rail.
 
 ### Phone frame (signature)
 A near-black bezel (7px padding, 34px radius) holding a real 600×1339 app screen at 27px radius, with the phone shadow. Captioned above by a number in Anton and one bold Roboto Flex line. Used in the rail and the closing pair; always real screens, never placeholders.
@@ -247,7 +246,7 @@ Surface fill (white on paper, night-2 in dark mode), 1px border (lilac-2 / night
 - **Do** use the soft negative-spread shadows only on phones, app icons and the primary button.
 - **Do** keep the legal pages plain: one 46rem column, system light/dark, the sunset only as the 6px top strip.
 - **Do** respect reduced motion: no transitions when it is set.
-- **Don't** capture vertical scrolling. The rail only moves on horizontal gestures and its buttons.
+- **Don't** capture vertical scrolling. The rail only moves on horizontal gestures, arrow keys and its scroll indicator.
 
 ### Don't:
 - **Don't** use game key art, logos or official imagery anywhere; the app's own screens and icon are the only imagery.

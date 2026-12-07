@@ -35,8 +35,6 @@ STRINGS = {
         "note": "Unofficial fan app · Free with ads",
         "nav": ["Features", "Support", "Privacy"],
         "lang": "Language",
-        "prev": "Previous screen", "next": "Next screen",
-        "togo": "{n} to go", "done": "That's all nine",
         "shot": "Screenshot",
         "rail_label": "App screens",
         "captions": [
@@ -67,8 +65,6 @@ STRINGS = {
         "note": "Inoffizielle Fan-App · Kostenlos mit Werbung",
         "nav": ["Funktionen", "Support", "Datenschutz"],
         "lang": "Sprache",
-        "prev": "Vorheriger Screen", "next": "Nächster Screen",
-        "togo": "noch {n}", "done": "Alle neun gesehen",
         "shot": "Screenshot",
         "rail_label": "App-Screens",
         "captions": [
@@ -99,8 +95,6 @@ STRINGS = {
         "note": "Appli de fan non officielle · Gratuite avec pubs",
         "nav": ["Fonctionnalités", "Assistance", "Confidentialité"],
         "lang": "Langue",
-        "prev": "Écran précédent", "next": "Écran suivant",
-        "togo": "encore {n}", "done": "Les neuf, c’est vu",
         "shot": "Capture d’écran",
         "rail_label": "Écrans de l’appli",
         "captions": [
@@ -131,8 +125,6 @@ STRINGS = {
         "note": "App de fans no oficial · Gratis con anuncios",
         "nav": ["Funciones", "Ayuda", "Privacidad"],
         "lang": "Idioma",
-        "prev": "Pantalla anterior", "next": "Pantalla siguiente",
-        "togo": "faltan {n}", "done": "Ya has visto las nueve",
         "shot": "Captura de pantalla",
         "rail_label": "Pantallas de la app",
         "captions": [
@@ -159,8 +151,6 @@ LANG_NAMES = {"en": "English", "de": "Deutsch", "fr": "Français", "es": "Españ
 
 ICON_DOWNLOAD = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 ICON_CLOCK = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
-ICON_PREV = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
-ICON_NEXT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
 
 def e(s):
@@ -264,14 +254,10 @@ def page(lang):
       </div>
     </div>
     <div class="rail-wrap">
-      <ol class="rail" data-rail aria-label="{e(t['rail_label'])}">
+      <ol class="rail" data-rail tabindex="0" aria-label="{e(t['rail_label'])}">
         {''.join(cards)}
       </ol>
-      <div class="rail-ctrl">
-        <p class="count" data-count data-togo="{e(t['togo'])}" data-done="{e(t['done'])}" aria-live="polite"><span data-index>1</span><span class="of"> / 9</span> <span class="togo" data-togo-text>{e(t['togo'].format(n=8))}</span></p>
-        <button type="button" class="nav-btn" data-prev aria-label="{e(t['prev'])}">{ICON_PREV}</button>
-        <button type="button" class="nav-btn" data-next aria-label="{e(t['next'])}">{ICON_NEXT}</button>
-      </div>
+      <div class="scroller" data-scroller aria-hidden="true"><div class="thumb" data-thumb></div></div>
     </div>
   </section>
 

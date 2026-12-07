@@ -21,8 +21,8 @@ OWN-WORLD: Sunset ground: magenta #C2338F behind the text, coral #F2706A → ora
 
 STORY: The visitor sees in one glance it's an unofficial companion with missions, map and a 100% checklist, slides through the real screens, reads the numbers, trusts the offline/no-account promise, and taps Google Play.
 
-FIRST VIEWPORT: Brand row top (icon, Anton wordmark, Features/Support/Privacy, language switch). Left: 2-line Anton headline. Right: one paragraph plus Google Play button and an "App Store · soon" pill. Below: a control lane (counter "1 / 9 · 8 to go", prev/next), then the rail of number-captioned phones running off the right edge.
+FIRST VIEWPORT: Brand row top (icon, Anton wordmark, Features/Support/Privacy, language switch). Left: 2-line Anton headline. Right: one paragraph plus Google Play button and an "App Store · soon" pill. Below: a thin scroll indicator, then the rail of number-captioned phones running off the right edge.
 
-FORM: Screenshot rail, position 6 of my ordered list, dealt as lead. seed:b2a5771feebe3c21. Signature interaction: a native horizontal swipe rail with scroll-snap and prev/next buttons on every screen; the counter shows the remainder and each card has its own anchor (#map, #radio). Vertical scrolling is never captured (user decision: no scroll-jacking).
+FORM: Screenshot rail, position 6 of my ordered list, dealt as lead. seed:b2a5771feebe3c21. Signature interaction: a native horizontal swipe rail with scroll-snap and a draggable scroll indicator on every screen (user decision: no counter, no prev/next buttons); each card has its own anchor (#map, #radio). Vertical scrolling is never captured (user decision: no scroll-jacking).
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance

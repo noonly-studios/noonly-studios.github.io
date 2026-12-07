@@ -291,7 +291,7 @@
       },
       "label": {
         "displayName": "Label",
-        "purpose": "Caption lines, counter, button text."
+        "purpose": "Caption lines, button text."
       }
     },
     "gradients": [
@@ -399,14 +399,6 @@
       "description": "Pill outline holding the four languages; current one filled.",
       "html": "<div class=\"ds-ground\"><nav class=\"ds-langs\"><a href=\"#\" aria-current=\"true\">EN</a><a href=\"#\">DE</a><a href=\"#\">FR</a><a href=\"#\">ES</a></nav></div>",
       "css": ":host{--magenta:#C2338F;--coral:#F2706A;--orange:#FFAA55;--peach:#FFF4EA;--pink:#FFB3AF;--ink:#2A0A1E;--night:#16111B;--night-line:#38333E;--lilac:#E9DFEE;--lilac-2:#CFC2DA;--paper:#FFF7FF;--brick:#A63839;--display:\"Anton\",\"Roboto Flex\",sans-serif;--text:\"Roboto Flex\",system-ui,sans-serif;font-family:var(--text);} .ds-ground{background:var(--magenta);padding:24px;color:#fff} .ds-langs{display:inline-flex;border:1.5px solid rgba(255,255,255,.55);border-radius:999px;padding:3px} .ds-langs a{color:inherit;font:700 13px/1.4 var(--text);letter-spacing:.06em;text-decoration:none;padding:4px 9px;border-radius:999px} .ds-langs a[aria-current]{background:#fff;color:var(--magenta)} .ds-langs a:not([aria-current]):hover{background:rgba(255,255,255,.18)} .ds-langs a:focus-visible{outline:3px solid var(--peach);outline-offset:3px}"
-    },
-    {
-      "name": "Rail Controls",
-      "kind": "nav",
-      "refersTo": "nav-btn",
-      "description": "Counter with remainder plus round prev/next buttons.",
-      "html": "<div class=\"ds-ground\"><div class=\"ds-ctrl\"><p class=\"ds-count\">1<span class=\"ds-of\"> / 9</span> <span class=\"ds-togo\">8 to go</span></p><button class=\"ds-nav\" disabled aria-label=\"Previous\"><svg viewBox=\"0 0 24 24\"><path d=\"M15 5l-7 7 7 7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><button class=\"ds-nav\" aria-label=\"Next\"><svg viewBox=\"0 0 24 24\"><path d=\"M9 5l7 7-7 7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button></div></div>",
-      "css": ":host{--magenta:#C2338F;--coral:#F2706A;--orange:#FFAA55;--peach:#FFF4EA;--pink:#FFB3AF;--ink:#2A0A1E;--night:#16111B;--night-line:#38333E;--lilac:#E9DFEE;--lilac-2:#CFC2DA;--paper:#FFF7FF;--brick:#A63839;--display:\"Anton\",\"Roboto Flex\",sans-serif;--text:\"Roboto Flex\",system-ui,sans-serif;font-family:var(--text);} .ds-ground{background:var(--magenta);padding:24px;color:#fff} .ds-ctrl{display:flex;align-items:center;gap:10px} .ds-count{margin:0 8px 0 0;font:700 15px/1.3 var(--text);font-variant-numeric:tabular-nums} .ds-of{font-weight:500} .ds-togo{margin-left:6px;color:var(--peach)} .ds-nav{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:0;background:rgba(22,17,27,.85);color:#fff;cursor:pointer;transition:background .2s,opacity .2s} .ds-nav svg{width:22px;height:22px} .ds-nav:hover{background:var(--night)} .ds-nav:disabled{opacity:.35;cursor:default} .ds-nav:focus-visible{outline:3px solid var(--peach);outline-offset:3px}"
     },
     {
       "name": "Captioned Phone",

@@ -43,7 +43,7 @@
       </div>
     </div>
     <div class="rail-wrap">
-      <ol class="rail" data-rail aria-label="App-Screens">
+      <ol class="rail" data-rail tabindex="0" aria-label="App-Screens">
         <li class="card" id="map">
           <h2 class="cap"><span class="cap-title">4.000+ Orte</span><span class="cap-line">Interaktive Karte mit über 120 Kategorien</span></h2>
           <div class="phone"><img src="../assets/screens/de/map.webp" width="600" height="1339" loading="eager" decoding="async" alt="Screenshot: 4.000+ Orte"></div>
@@ -73,11 +73,7 @@
           <div class="phone"><img src="../assets/screens/de/lists_light.webp" width="600" height="1339" loading="lazy" decoding="async" alt="Screenshot: Kein Konto"></div>
         </li>
       </ol>
-      <div class="rail-ctrl">
-        <p class="count" data-count data-togo="noch {n}" data-done="Alle neun gesehen" aria-live="polite"><span data-index>1</span><span class="of"> / 9</span> <span class="togo" data-togo-text>noch 8</span></p>
-        <button type="button" class="nav-btn" data-prev aria-label="Vorheriger Screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-        <button type="button" class="nav-btn" data-next aria-label="Nächster Screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      </div>
+      <div class="scroller" data-scroller aria-hidden="true"><div class="thumb" data-thumb></div></div>
     </div>
   </section>
 
